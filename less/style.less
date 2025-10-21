@@ -1,0 +1,59 @@
+@spacing: 16px;
+@font-size: 14px;
+@base-color: #3498db;
+@dark: #2c3e50;
+
+.button {
+  padding: @spacing;
+  font-size: @font-size;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.15s ease;
+}
+
+.primary-button {
+  .button;
+  background-color: fade(@base-color, 10%);
+  color: fade(#ffffff, 100%);
+  &:hover {
+    background-color: fade(@base-color, 0%);
+    transform: translateY(-2px);
+  }
+}
+
+.secondary-button {
+  .button;
+  background: fade(@dark, 80%);
+  color: white;
+  &:hover {
+    background: fade(@dark, 60%);
+  }
+}
+
+nav {
+  background: @dark;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 6px;
+
+  ul {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+  }
+
+  li {
+    padding: 8px 12px;
+    border-radius: 4px;
+    &:hover {
+      background: fade(#fff, 8%);
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+}
